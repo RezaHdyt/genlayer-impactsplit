@@ -1,0 +1,95 @@
+{
+  "network": "studionet",
+  "chainId": 61999,
+  "txs": {
+    "fund_applicant_1": "0x6867eca930afd4b9df3c2cf50ad26b22854748a3daf1c35bfecf47629268ab24",
+    "fund_applicant_2": "0xe44bbef8ee882884dd08c84a85afecd01e83092057aff75ccaff61f90d68c7e6",
+    "fund_applicant_3": "0x55c5f5064f80df5463b37289edf37a9c9b405f3d6b0fa77a0eec9f9f4a145450",
+    "deploy": "0x00994b314644d31975b52f78b9e925850555bbf8676468b19dd6226dacd00c81",
+    "create_round": "0xd655b1770dd473223d8c99990bc93118e25fc330d2bbabcfc9cde6e9faa6787f",
+    "apply_1": "0xadf68930b8e5dd84fa621c19844b778dd370d54f307102f3d3ab4b3fe9f943db",
+    "apply_2": "0x22f0450d46a256c0a8ede737c68264c1930065f1de9c77d21077de4af9156b5e",
+    "apply_3": "0x545343aa13139aefd08f7ce381d7c4796394f69e0453e1cc7e1695b42a16a9ec",
+    "judge_round": "0xa90ba94009b5510a9288492547bb2dfd8a1809d0297019e3ddd4c25561617055"
+  },
+  "notes": [],
+  "contract": "0x39459e94Bd21fb1d4B5B7fDF73188d0F17Fe032A",
+  "deploy_status": "5",
+  "create_round_status": "5",
+  "apply_1_status": "5",
+  "apply_2_status": "5",
+  "apply_3_status": "5",
+  "round_before_judging": {
+    "applicant_count": 3,
+    "cap_bps": 4000,
+    "created_at": 1797421947,
+    "criteria": "Fund public-good documentation and education pages. Score documented public benefit, depth and clarity of the material, and evidence it is maintained for public use. Placeholder or content-free pages score zero.",
+    "deadline": 1797422367,
+    "funder": "0x08b558924c307f1941b8fa39cfdfeaf91531e43b",
+    "id": "is-1",
+    "pool": "300000000000000000",
+    "rationale": "",
+    "returned_to_funder": 0,
+    "status": "OPEN",
+    "title": "Open documentation impact (fixture round)"
+  },
+  "judge_round_status": "5",
+  "judge_finalized_status": "7",
+  "round": {
+    "applicant_count": 3,
+    "cap_bps": 4000,
+    "created_at": 1797421947,
+    "criteria": "Fund public-good documentation and education pages. Score documented public benefit, depth and clarity of the material, and evidence it is maintained for public use. Placeholder or content-free pages score zero.",
+    "deadline": 1797422367,
+    "funder": "0x08b558924c307f1941b8fa39cfdfeaf91531e43b",
+    "id": "is-1",
+    "pool": "300000000000000000",
+    "rationale": "Applicant 1: Evidence failed to load, so no impact can be verified -> 0. Applicant 2: IANA's example domains page is a well-maintained, authoritative public-good documentation resource explaining reserved domains (RFC 2606/6761), widely used in documentation. Clear, deep, actively maintained -> 85. Applicant 3: example.com is a minimal placeholder page; while widely used, it is explicitly not a service and lacks substantive educational content -> 0.",
+    "returned_to_funder": "180000000000000000",
+    "status": "JUDGED",
+    "title": "Open documentation impact (fixture round)"
+  },
+  "applications": [
+    {
+      "applicant": "0x6af42b99bee1c7fb9ad1b8efd58923551cd94a91",
+      "applied_at": 1797421955,
+      "evidence_url": "https://www.gnu.org/philosophy/free-sw.html",
+      "payout": 0,
+      "project_title": "Free software philosophy (fixture)",
+      "round_id": "is-1",
+      "score": 0
+    },
+    {
+      "applicant": "0x44093fc543902d38fb2e0b42a48dc84ceb7b73d0",
+      "applied_at": 1797421962,
+      "evidence_url": "https://www.iana.org/help/example-domains",
+      "payout": "120000000000000000",
+      "project_title": "Example domains documentation (fixture)",
+      "round_id": "is-1",
+      "score": 85
+    },
+    {
+      "applicant": "0x009e2ab197f06f9c7c99e41b744966529f273865",
+      "applied_at": 1797421969,
+      "evidence_url": "https://example.com/",
+      "payout": 0,
+      "project_title": "Placeholder page (fixture)",
+      "round_id": "is-1",
+      "score": 0
+    }
+  ],
+  "funder": "0x08B558924C307F1941b8Fa39CfdFeaf91531e43B",
+  "applicant_addresses": [
+    "0x6Af42b99beE1c7fb9Ad1b8eFd58923551Cd94A91",
+    "0x44093fC543902D38Fb2E0b42A48Dc84CeB7b73D0",
+    "0x009E2AB197F06f9C7C99E41B744966529f273865"
+  ],
+  "arithmetic": {
+    "pool": "300000000000000000",
+    "cap_per_applicant": "120000000000000000",
+    "payout_sum": "120000000000000000",
+    "returned_to_funder": "180000000000000000",
+    "payouts_plus_returned_equals_pool": true,
+    "all_payouts_within_cap": true
+  }
+}
